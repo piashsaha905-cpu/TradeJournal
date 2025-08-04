@@ -1,0 +1,727 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red212\green212\blue212;\red113\green192\blue131;
+\red109\green115\blue120;\red167\green197\blue152;\red183\green111\blue247;\red54\green192\blue160;\red246\green124\blue48;
+\red238\green46\blue56;}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c86275\c86275\c86275;\cssrgb\c50588\c78824\c58431;
+\cssrgb\c50196\c52549\c54510;\cssrgb\c70980\c80784\c65882;\cssrgb\c77255\c54118\c97647;\cssrgb\c23922\c78824\c69020;\cssrgb\c98039\c56471\c24314;
+\cssrgb\c95686\c27843\c27843;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 html\cf5 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf7 \strokec7 "en"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf7 \strokec7 "UTF-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \strokec5 Trade Journal\cf6 \strokec6 </\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "https://cdn.jsdelivr.net/npm/chart.js"\cf6 \strokec6 ></\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "stylesheet"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 body\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf9 \strokec9 'Inter'\cf8 \strokec8 ,\cf5 \strokec5  \cf7 \strokec7 sans-serif\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .modal\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 none\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Hidden by default */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 fixed\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Stay in place */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf11 \strokec11 1000\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Sit on top */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 left:\cf5 \strokec5  \cf11 \strokec11 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf11 \strokec11 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf11 \strokec11 100%\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Full width */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf11 \strokec11 100%\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Full height */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow:\cf5 \strokec5  \cf7 \strokec7 auto\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Enable scroll if needed */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 rgb(\cf11 \strokec11 0\cf8 \strokec8 ,\cf11 \strokec11 0\cf8 \strokec8 ,\cf11 \strokec11 0\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Fallback color */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf11 \strokec11 0\cf8 \strokec8 ,\cf11 \strokec11 0\cf8 \strokec8 ,\cf11 \strokec11 0\cf8 \strokec8 ,\cf11 \strokec11 0.4\cf7 \strokec7 )\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Black w/ opacity */\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .modal-content\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #fefefe\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf11 \strokec11 5%\cf5 \strokec5  \cf7 \strokec7 auto\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* 5% from the top and centered */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf11 \strokec11 20px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf11 \strokec11 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #888\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf11 \strokec11 90%\cf8 \strokec8 ;\cf5 \strokec5  \cf10 \strokec10 /* Responsive width */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-width:\cf5 \strokec5  \cf11 \strokec11 600px\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf11 \strokec11 0.5rem\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 body\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-100 text-gray-800"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf10 \strokec10 <!-- Navigation -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 nav\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white shadow-md sticky top-0 z-50"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center justify-between h-16"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-bold text-xl text-indigo-600"\cf6 \strokec6 >\cf5 \strokec5 TradeJournal\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden md:block"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-10 flex items-baseline space-x-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 a\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "#dashboard"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-link text-gray-600 hover:bg-indigo-600 hover:text-white px-3 py-2 rounded-md text-sm font-medium"\cf6 \strokec6 >\cf5 \strokec5 Dashboard\cf6 \strokec6 </\cf2 \strokec2 a\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 a\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "#trades"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-link text-gray-600 hover:bg-indigo-600 hover:text-white px-3 py-2 rounded-md text-sm font-medium"\cf6 \strokec6 >\cf5 \strokec5 Trades\cf6 \strokec6 </\cf2 \strokec2 a\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 a\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "#journal"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-link text-gray-600 hover:bg-indigo-600 hover:text-white px-3 py-2 rounded-md text-sm font-medium"\cf6 \strokec6 >\cf5 \strokec5 Journal\cf6 \strokec6 </\cf2 \strokec2 a\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "-mr-2 flex md:hidden"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "button"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "mobile-menu-button"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-100 inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-white hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-100 focus:ring-white"\cf5 \strokec5  \cf4 \strokec4 aria-controls\cf6 \strokec6 =\cf7 \strokec7 "mobile-menu"\cf5 \strokec5  \cf4 \strokec4 aria-expanded\cf6 \strokec6 =\cf7 \strokec7 "false"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "sr-only"\cf6 \strokec6 >\cf5 \strokec5 Open main menu\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 svg\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block h-6 w-6"\cf5 \strokec5  \cf4 \strokec4 xmlns\cf6 \strokec6 =\cf7 \strokec7 "http://www.w3.org/2000/svg"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "none"\cf5 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf7 \strokec7 "0 0 24 24"\cf5 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 aria-hidden\cf6 \strokec6 =\cf7 \strokec7 "true"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf7 \strokec7 "round"\cf5 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf7 \strokec7 "round"\cf5 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf7 \strokec7 "2"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M4 6h16M4 12h16M4 18h16"\cf5 \strokec5  \cf6 \strokec6 />\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 svg\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 svg\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden h-6 w-6"\cf5 \strokec5  \cf4 \strokec4 xmlns\cf6 \strokec6 =\cf7 \strokec7 "http://www.w3.org/2000/svg"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "none"\cf5 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf7 \strokec7 "0 0 24 24"\cf5 \strokec5  \cf4 \strokec4 stroke\cf6 \strokec6 =\cf7 \strokec7 "currentColor"\cf5 \strokec5  \cf4 \strokec4 aria-hidden\cf6 \strokec6 =\cf7 \strokec7 "true"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 stroke-linecap\cf6 \strokec6 =\cf7 \strokec7 "round"\cf5 \strokec5  \cf4 \strokec4 stroke-linejoin\cf6 \strokec6 =\cf7 \strokec7 "round"\cf5 \strokec5  \cf4 \strokec4 stroke-width\cf6 \strokec6 =\cf7 \strokec7 "2"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M6 18L18 6M6 6l12 12"\cf5 \strokec5  \cf6 \strokec6 />\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 svg\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "md:hidden hidden"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "mobile-menu"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-2 pt-2 pb-3 space-y-1 sm:px-3"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 a\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "#dashboard"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-link text-gray-600 hover:bg-indigo-600 hover:text-white block px-3 py-2 rounded-md text-base font-medium"\cf6 \strokec6 >\cf5 \strokec5 Dashboard\cf6 \strokec6 </\cf2 \strokec2 a\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 a\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "#trades"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-link text-gray-600 hover:bg-indigo-600 hover:text-white block px-3 py-2 rounded-md text-base font-medium"\cf6 \strokec6 >\cf5 \strokec5 Trades\cf6 \strokec6 </\cf2 \strokec2 a\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 a\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "#journal"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nav-link text-gray-600 hover:bg-indigo-600 hover:text-white block px-3 py-2 rounded-md text-base font-medium"\cf6 \strokec6 >\cf5 \strokec5 Journal\cf6 \strokec6 </\cf2 \strokec2 a\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 nav\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 main\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "max-w-7xl mx-auto py-6 sm:px-6 lg:px-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf10 \strokec10 <!-- User ID Display -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-4 py-2 mb-4 bg-white rounded-lg shadow-sm"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-sm text-gray-600"\cf6 \strokec6 >\cf5 \strokec5 Your User ID: \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "userId"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "font-mono bg-gray-200 px-2 py-1 rounded"\cf6 \strokec6 >\cf5 \strokec5 Loading...\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 ></\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf10 \strokec10 <!-- Content Sections -->\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "dashboard"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "page p-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl font-bold mb-4"\cf6 \strokec6 >\cf5 \strokec5 Dashboard\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white p-6 rounded-lg shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-semibold text-gray-600"\cf6 \strokec6 >\cf5 \strokec5 Total P/L\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "total-pl"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-bold mt-2"\cf6 \strokec6 >\cf5 \strokec5 $0.00\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white p-6 rounded-lg shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-semibold text-gray-600"\cf6 \strokec6 >\cf5 \strokec5 Win Rate\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "win-rate"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-bold mt-2"\cf6 \strokec6 >\cf5 \strokec5 0%\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white p-6 rounded-lg shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-semibold text-gray-600"\cf6 \strokec6 >\cf5 \strokec5 Total Trades\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "total-trades"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-bold mt-2"\cf6 \strokec6 >\cf5 \strokec5 0\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white p-6 rounded-lg shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-lg font-semibold text-gray-600"\cf6 \strokec6 >\cf5 \strokec5 Profitable Trades\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "profitable-trades"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-bold mt-2"\cf6 \strokec6 >\cf5 \strokec5 0\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white p-6 rounded-lg shadow-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-xl font-semibold mb-4"\cf6 \strokec6 >\cf5 \strokec5 P/L Over Time\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 canvas\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "plChart"\cf6 \strokec6 ></\cf2 \strokec2 canvas\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trades"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "page hidden p-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex justify-between items-center mb-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl font-bold"\cf6 \strokec6 >\cf5 \strokec5 Trades\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "add-trade-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700"\cf6 \strokec6 >\cf5 \strokec5 Add Trade\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white shadow-md rounded-lg overflow-x-auto"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 table\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "min-w-full divide-y divide-gray-200"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 thead\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-50"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 tr\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 Date\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 Instrument\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 Platform\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 Timeframe\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 Status\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 P/L\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 th\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider"\cf6 \strokec6 >\cf5 \strokec5 Actions\cf6 \strokec6 </\cf2 \strokec2 th\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 tr\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 thead\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 tbody\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trades-table-body"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-white divide-y divide-gray-200"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf10 \strokec10 <!-- Trade rows will be inserted here -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 tbody\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 table\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "page hidden p-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex justify-between items-center mb-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-3xl font-bold"\cf6 \strokec6 >\cf5 \strokec5 Journal\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "add-journal-entry-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700"\cf6 \strokec6 >\cf5 \strokec5 New Entry\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-entries"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "space-y-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 <!-- Journal entries will be inserted here -->\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 main\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf10 \strokec10 <!-- Modals -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-modal"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "modal"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "modal-content"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-bold mb-4"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-modal-title"\cf6 \strokec6 >\cf5 \strokec5 Add Trade\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 form\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-form"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "hidden"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-id"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "grid grid-cols-1 md:grid-cols-2 gap-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-date"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Date\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "date"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-date"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-instrument"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Instrument\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "text"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-instrument"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf7 \strokec7 "e.g., AAPL, EUR/USD"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                      \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-type"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Type\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 select\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-type"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \strokec5 Long\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \strokec5 Short\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 select\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-timeframe"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Timeframe\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 select\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-timeframe"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \strokec5 Daytrade\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \strokec5 Swing\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \strokec5 Scalp\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                             \cf6 \strokec6 <\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \strokec5 Position\cf6 \strokec6 </\cf2 \strokec2 option\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 </\cf2 \strokec2 select\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-entry"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Entry Price\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "number"\cf5 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf7 \strokec7 "any"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-entry"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-exit"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Exit Price\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "number"\cf5 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf7 \strokec7 "any"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-exit"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                      \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-size"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Size\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "number"\cf5 \strokec5  \cf4 \strokec4 step\cf6 \strokec6 =\cf7 \strokec7 "any"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-size"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf7 \strokec7 "e.g., 100, 0.1"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-platform"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Platform\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "text"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-platform"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf7 \strokec7 "e.g., Thinkorswim, MT4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-market-condition"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Market Condition\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "text"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-market-condition"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 placeholder\cf6 \strokec6 =\cf7 \strokec7 "e.g., Trending, Ranging, Volatile"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                  \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "trade-notes"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Notes\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 textarea\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "trade-notes"\cf5 \strokec5  \cf4 \strokec4 rows\cf6 \strokec6 =\cf7 \strokec7 "3"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf6 \strokec6 ></\cf2 \strokec2 textarea\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-6 flex justify-end space-x-2"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "button"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "cancel-trade-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-300 text-gray-800 px-4 py-2 rounded-md hover:bg-gray-400"\cf6 \strokec6 >\cf5 \strokec5 Cancel\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "submit"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700"\cf6 \strokec6 >\cf5 \strokec5 Save\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 form\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-modal"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "modal"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "modal-content"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-2xl font-bold mb-4"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-modal-title"\cf6 \strokec6 >\cf5 \strokec5 New Journal Entry\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 form\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-form"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "hidden"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-id"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "journal-title"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Title\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "text"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-title"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mb-4"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "journal-content"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "block text-sm font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Content\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 textarea\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-content"\cf5 \strokec5  \cf4 \strokec4 rows\cf6 \strokec6 =\cf7 \strokec7 "6"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm"\cf5 \strokec5  \cf4 \strokec4 required\cf6 \strokec6 ></\cf2 \strokec2 textarea\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf10 \strokec10 <!-- Checklist -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-4 space-y-2"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-checklist"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 h4\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "text-md font-medium text-gray-700"\cf6 \strokec6 >\cf5 \strokec5 Pre-Trade Checklist\cf6 \strokec6 </\cf2 \strokec2 h4\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "checklist-macro"\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "macro"\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "checkbox"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "checklist-macro"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-2 block text-sm text-gray-900"\cf6 \strokec6 >\cf5 \strokec5 A. Analyze Macro Environment\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "checklist-oversized"\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "oversized"\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "checkbox"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "checklist-oversized"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-2 block text-sm text-gray-900"\cf6 \strokec6 >\cf5 \strokec5 B. Did not oversize my position\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "checklist-revenge"\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "revenge"\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "checkbox"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "checklist-revenge"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-2 block text-sm text-gray-900"\cf6 \strokec6 >\cf5 \strokec5 C. Not taking a revenge trade\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "checklist-analysis"\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "analysis"\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "checkbox"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "checklist-analysis"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-2 block text-sm text-gray-900"\cf6 \strokec6 >\cf5 \strokec5 D. I have done my analysis and Notes\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "checklist-risk"\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "risk"\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "checkbox"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "checklist-risk"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-2 block text-sm text-gray-900"\cf6 \strokec6 >\cf5 \strokec5 E. Proper Risk Management Strategy\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "flex items-center"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 input\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "checklist-stoploss"\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "stoploss"\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "checkbox"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "h-4 w-4 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 label\cf5 \strokec5  \cf4 \strokec4 for\cf6 \strokec6 =\cf7 \strokec7 "checklist-stoploss"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ml-2 block text-sm text-gray-900"\cf6 \strokec6 >\cf5 \strokec5 F. Stop Loss in Place\cf6 \strokec6 </\cf2 \strokec2 label\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 <!-- Warning Message -->\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-warning"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "hidden mt-4 p-3 bg-red-100 border border-red-400 text-red-700 rounded-md"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     You have not met all pre-trade conditions. It is advised not to take this trade.\cb1 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "mt-6 flex justify-end space-x-2"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "button"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "cancel-journal-btn"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-gray-300 text-gray-800 px-4 py-2 rounded-md hover:bg-gray-400"\cf6 \strokec6 >\cf5 \strokec5 Cancel\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "submit"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "bg-indigo-600 text-white px-4 py-2 rounded-md hover:bg-indigo-700"\cf6 \strokec6 >\cf5 \strokec5 Save\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 form\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf5 \strokec5  \cf4 \strokec4 type\cf6 \strokec6 =\cf7 \strokec7 "module"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf10 \strokec10 // Use environment-provided Firebase config\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  firebaseConfig \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 typeof\cf5 \strokec5  __firebase_config \cf8 \strokec8 !==\cf5 \strokec5  \cf9 \strokec9 'undefined'\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  \cf13 \strokec13 JSON\cf8 \strokec8 .\cf5 \strokec5 parse\cf8 \strokec8 (\cf5 \strokec5 __firebase_config\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\};\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  appId \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 typeof\cf5 \strokec5  __app_id \cf8 \strokec8 !==\cf5 \strokec5  \cf9 \strokec9 'undefined'\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  __app_id \cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'default-app-id'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // Import Firebase modules\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 import\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  initializeApp \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 from\cf5 \strokec5  \cf9 \strokec9 "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 import\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  getFirestore\cf8 \strokec8 ,\cf5 \strokec5  collection\cf8 \strokec8 ,\cf5 \strokec5  addDoc\cf8 \strokec8 ,\cf5 \strokec5  getDoc\cf8 \strokec8 ,\cf5 \strokec5  doc\cf8 \strokec8 ,\cf5 \strokec5  updateDoc\cf8 \strokec8 ,\cf5 \strokec5  deleteDoc\cf8 \strokec8 ,\cf5 \strokec5  onSnapshot\cf8 \strokec8 ,\cf5 \strokec5  query \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 from\cf5 \strokec5  \cf9 \strokec9 "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 import\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  getAuth\cf8 \strokec8 ,\cf5 \strokec5  signInAnonymously\cf8 \strokec8 ,\cf5 \strokec5  signInWithCustomToken\cf8 \strokec8 ,\cf5 \strokec5  onAuthStateChanged \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 from\cf5 \strokec5  \cf9 \strokec9 "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf10 \strokec10 // Initialize Firebase\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  app \cf8 \strokec8 =\cf5 \strokec5  initializeApp\cf8 \strokec8 (\cf5 \strokec5 firebaseConfig\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  db \cf8 \strokec8 =\cf5 \strokec5  getFirestore\cf8 \strokec8 (\cf5 \strokec5 app\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  auth \cf8 \strokec8 =\cf5 \strokec5  getAuth\cf8 \strokec8 (\cf5 \strokec5 app\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  userId \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  plChart \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  tradesUnsubscribe \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  journalUnsubscribe \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- AUTHENTICATION ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 async\cf5 \strokec5  \cf12 \strokec12 function\cf5 \strokec5  initializeAuth\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             onAuthStateChanged\cf8 \strokec8 (\cf5 \strokec5 auth\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 user\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 user\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     userId \cf8 \strokec8 =\cf5 \strokec5  user\cf8 \strokec8 .\cf5 \strokec5 uid\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'userId'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  userId\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf10 \strokec10 // Once authenticated, load all data and set up listeners\cf5 \cb1 \strokec5 \
+\cb3                     loadDashboardData\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     setupTradeListeners\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     setupJournalListeners\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf10 \strokec10 // Clean up listeners if user signs out\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 tradesUnsubscribe\cf8 \strokec8 )\cf5 \strokec5  tradesUnsubscribe\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 journalUnsubscribe\cf8 \strokec8 )\cf5 \strokec5  journalUnsubscribe\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf10 \strokec10 // Use the initial auth token if available, otherwise sign in anonymously\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf12 \strokec12 typeof\cf5 \strokec5  __initial_auth_token \cf8 \strokec8 !==\cf5 \strokec5  \cf9 \strokec9 'undefined'\cf5 \strokec5  \cf8 \strokec8 &&\cf5 \strokec5  __initial_auth_token\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  signInWithCustomToken\cf8 \strokec8 (\cf5 \strokec5 auth\cf8 \strokec8 ,\cf5 \strokec5  __initial_auth_token\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  signInAnonymously\cf8 \strokec8 (\cf5 \strokec5 auth\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "Authentication failed:"\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'userId'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Auth Failed'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         initializeAuth\cf8 \strokec8 ();\cf5 \strokec5  \cf10 \strokec10 // Start the authentication process\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- NAVIGATION ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  navLinks \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 '.nav-link'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  pages \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 '.page'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  mobileMenuButton \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'mobile-menu-button'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  mobileMenu \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'mobile-menu'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  mobileMenuOpenIcon \cf8 \strokec8 =\cf5 \strokec5  mobileMenuButton\cf8 \strokec8 .\cf5 \strokec5 querySelector\cf8 \strokec8 (\cf9 \strokec9 'svg:first-child'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  mobileMenuCloseIcon \cf8 \strokec8 =\cf5 \strokec5  mobileMenuButton\cf8 \strokec8 .\cf5 \strokec5 querySelector\cf8 \strokec8 (\cf9 \strokec9 'svg:last-child'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3         mobileMenuButton\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             mobileMenu\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 toggle\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             mobileMenuOpenIcon\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 toggle\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             mobileMenuCloseIcon\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 toggle\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         navLinks\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 link \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             link\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 e\cf8 \strokec8 .\cf5 \strokec5 preventDefault\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  targetId \cf8 \strokec8 =\cf5 \strokec5  link\cf8 \strokec8 .\cf5 \strokec5 getAttribute\cf8 \strokec8 (\cf9 \strokec9 'href'\cf8 \strokec8 ).\cf5 \strokec5 substring\cf8 \strokec8 (\cf14 \strokec14 1\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 pages\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 page \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     page\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 toggle\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 ,\cf5 \strokec5  page\cf8 \strokec8 .\cf5 \strokec5 id \cf8 \strokec8 !==\cf5 \strokec5  targetId\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf10 \strokec10 // For mobile menu, close it after clicking a link\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 mobileMenu\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 contains\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     mobileMenu\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     mobileMenuOpenIcon\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     mobileMenuCloseIcon\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- DASHBOARD ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  loadDashboardData\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  tradesCollection \cf8 \strokec8 =\cf5 \strokec5  collection\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /trades`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             onSnapshot\cf8 \strokec8 (\cf5 \strokec5 tradesCollection\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 snapshot\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  trades \cf8 \strokec8 =\cf5 \strokec5  snapshot\cf8 \strokec8 .\cf5 \strokec5 docs\cf8 \strokec8 .\cf5 \strokec5 map\cf8 \strokec8 (\cf5 \strokec5 doc \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 (\{...\cf5 \strokec5 doc\cf8 \strokec8 .\cf5 \strokec5 data\cf8 \strokec8 (),\cf5 \strokec5  id\cf8 \strokec8 :\cf5 \strokec5  doc\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}));\cf5 \cb1 \strokec5 \
+\cb3                 updateDashboard\cf8 \strokec8 (\cf5 \strokec5 trades\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  updateDashboard\cf8 \strokec8 (\cf5 \strokec5 trades\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  totalTrades \cf8 \strokec8 =\cf5 \strokec5  trades\cf8 \strokec8 .\cf5 \strokec5 length\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  profitableTrades \cf8 \strokec8 =\cf5 \strokec5  trades\cf8 \strokec8 .\cf5 \strokec5 filter\cf8 \strokec8 (\cf5 \strokec5 t \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 t\cf8 \strokec8 .\cf5 \strokec5 exit \cf8 \strokec8 -\cf5 \strokec5  t\cf8 \strokec8 .\cf5 \strokec5 entry\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 t\cf8 \strokec8 .\cf5 \strokec5 size \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 >\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ).\cf5 \strokec5 length\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  totalPL \cf8 \strokec8 =\cf5 \strokec5  trades\cf8 \strokec8 .\cf5 \strokec5 reduce\cf8 \strokec8 ((\cf5 \strokec5 sum\cf8 \strokec8 ,\cf5 \strokec5  t\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  sum \cf8 \strokec8 +\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 t\cf8 \strokec8 .\cf5 \strokec5 exit \cf8 \strokec8 -\cf5 \strokec5  t\cf8 \strokec8 .\cf5 \strokec5 entry\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 t\cf8 \strokec8 .\cf5 \strokec5 size \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ),\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  winRate \cf8 \strokec8 =\cf5 \strokec5  totalTrades \cf8 \strokec8 >\cf5 \strokec5  \cf14 \strokec14 0\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 profitableTrades \cf8 \strokec8 /\cf5 \strokec5  totalTrades\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf14 \strokec14 100\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'total-pl'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf15 \strokec15 $\cf8 \strokec8 $\{\cf5 \strokec5 totalPL\cf8 \strokec8 .\cf5 \strokec5 toFixed\cf8 \strokec8 (\cf14 \strokec14 2\cf8 \strokec8 )\}\cf9 \strokec9 `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'total-pl'\cf8 \strokec8 ).\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 color \cf8 \strokec8 =\cf5 \strokec5  totalPL \cf8 \strokec8 >=\cf5 \strokec5  \cf14 \strokec14 0\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  \cf9 \strokec9 'green'\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'red'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'win-rate'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf8 \strokec8 $\{\cf5 \strokec5 winRate\cf8 \strokec8 .\cf5 \strokec5 toFixed\cf8 \strokec8 (\cf14 \strokec14 1\cf8 \strokec8 )\}\cf9 \strokec9 %`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'total-trades'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  totalTrades\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'profitable-trades'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  profitableTrades\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             updatePLChart\cf8 \strokec8 (\cf5 \strokec5 trades\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  updatePLChart\cf8 \strokec8 (\cf5 \strokec5 trades\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  ctx \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'plChart'\cf8 \strokec8 ).\cf5 \strokec5 getContext\cf8 \strokec8 (\cf9 \strokec9 '2d'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  sortedTrades \cf8 \strokec8 =\cf5 \strokec5  trades\cf8 \strokec8 .\cf5 \strokec5 sort\cf8 \strokec8 ((\cf5 \strokec5 a\cf8 \strokec8 ,\cf5 \strokec5  b\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 (\cf5 \strokec5 a\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 -\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 (\cf5 \strokec5 b\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  labels \cf8 \strokec8 =\cf5 \strokec5  sortedTrades\cf8 \strokec8 .\cf5 \strokec5 map\cf8 \strokec8 (\cf5 \strokec5 t \cf8 \strokec8 =>\cf5 \strokec5  t\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  cumulativeData \cf8 \strokec8 =\cf5 \strokec5  sortedTrades\cf8 \strokec8 .\cf5 \strokec5 reduce\cf8 \strokec8 ((\cf5 \strokec5 acc\cf8 \strokec8 ,\cf5 \strokec5  trade\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  pnl \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 exit \cf8 \strokec8 -\cf5 \strokec5  trade\cf8 \strokec8 .\cf5 \strokec5 entry\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 size \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  lastTotal \cf8 \strokec8 =\cf5 \strokec5  acc\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 >\cf5 \strokec5  \cf14 \strokec14 0\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  acc\cf8 \strokec8 [\cf5 \strokec5 acc\cf8 \strokec8 .\cf5 \strokec5 length \cf8 \strokec8 -\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 0\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 acc\cf8 \strokec8 .\cf5 \strokec5 push\cf8 \strokec8 (\cf5 \strokec5 lastTotal \cf8 \strokec8 +\cf5 \strokec5  pnl\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf5 \strokec5  acc\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \},\cf5 \strokec5  \cf8 \strokec8 []);\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 plChart\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 plChart\cf8 \strokec8 .\cf5 \strokec5 destroy\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             plChart \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Chart\cf8 \strokec8 (\cf5 \strokec5 ctx\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 type\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'line'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 data\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     labels\cf8 \strokec8 :\cf5 \strokec5  labels\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                     datasets\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 [\{\cf5 \cb1 \strokec5 \
+\cb3                         label\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'Cumulative P/L'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         data\cf8 \strokec8 :\cf5 \strokec5  cumulativeData\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         borderColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'rgba(79, 70, 229, 1)'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         backgroundColor\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'rgba(79, 70, 229, 0.2)'\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         fill\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                         tension\cf8 \strokec8 :\cf5 \strokec5  \cf14 \strokec14 0.1\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \}]\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \},\cf5 \cb1 \strokec5 \
+\cb3                 options\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  responsive\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 true\cf8 \strokec8 ,\cf5 \strokec5  scales\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  y\cf8 \strokec8 :\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  beginAtZero\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 false\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \strokec5  \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- ICON HELPERS ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  getStatusIcons\cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  pl \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 exit \cf8 \strokec8 -\cf5 \strokec5  trade\cf8 \strokec8 .\cf5 \strokec5 entry\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 size \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  typeIcon \cf8 \strokec8 =\cf5 \strokec5  trade\cf8 \strokec8 .\cf5 \strokec5 type \cf8 \strokec8 ===\cf5 \strokec5  \cf9 \strokec9 'Long'\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 ?\cf5 \strokec5  \cf9 \strokec9 `<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 0l-3 3a1 1 0 001.414 1.414L9 9.414V13a1 1 0 102 0V9.414l1.293 1.293a1 1 0 001.414-1.414z" clip-rule="evenodd" /></svg>`\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 `<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm-3.707-7.293l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 10.586V7a1 1 0 10-2 0v3.586L7.707 9.293a1 1 0 00-1.414 1.414z" clip-rule="evenodd" /></svg>`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  resultIcon \cf8 \strokec8 =\cf5 \strokec5  pl \cf8 \strokec8 >=\cf5 \strokec5  \cf14 \strokec14 0\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 ?\cf5 \strokec5  \cf9 \strokec9 `<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" /></svg>`\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 `<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 17h8m0 0V9m0 8l-8-8-4 4-6-6" /></svg>`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 return\cf5 \strokec5  \cf9 \strokec9 `<div class="flex items-center space-x-2">\cf8 \strokec8 $\{\cf5 \strokec5 typeIcon\cf8 \strokec8 \}$\{\cf5 \strokec5 resultIcon\cf8 \strokec8 \}\cf9 \strokec9 </div>`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\
+\cb3         \cf10 \strokec10 // --- TRADES ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  tradeModal \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-modal'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  addTradeBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'add-trade-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  cancelTradeBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'cancel-trade-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  tradeForm \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-form'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  tradesTableBody \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trades-table-body'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  setupTradeListeners\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  tradesCollection \cf8 \strokec8 =\cf5 \strokec5  collection\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /trades`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             tradesUnsubscribe \cf8 \strokec8 =\cf5 \strokec5  onSnapshot\cf8 \strokec8 (\cf5 \strokec5 tradesCollection\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 snapshot\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  trades \cf8 \strokec8 =\cf5 \strokec5  snapshot\cf8 \strokec8 .\cf5 \strokec5 docs\cf8 \strokec8 .\cf5 \strokec5 map\cf8 \strokec8 (\cf5 \strokec5 doc \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 (\{...\cf5 \strokec5 doc\cf8 \strokec8 .\cf5 \strokec5 data\cf8 \strokec8 (),\cf5 \strokec5  id\cf8 \strokec8 :\cf5 \strokec5  doc\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}));\cf5 \cb1 \strokec5 \
+\cb3                 renderTrades\cf8 \strokec8 (\cf5 \strokec5 trades\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  renderTrades\cf8 \strokec8 (\cf5 \strokec5 trades\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             tradesTableBody\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             trades\cf8 \strokec8 .\cf5 \strokec5 sort\cf8 \strokec8 ((\cf5 \strokec5 a\cf8 \strokec8 ,\cf5 \strokec5 b\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 (\cf5 \strokec5 b\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 -\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 (\cf5 \strokec5 a\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 )).\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 trade \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  pl \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 exit \cf8 \strokec8 -\cf5 \strokec5  trade\cf8 \strokec8 .\cf5 \strokec5 entry\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 *\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 size \cf8 \strokec8 ||\cf5 \strokec5  \cf14 \strokec14 1\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  plClass \cf8 \strokec8 =\cf5 \strokec5  pl \cf8 \strokec8 >=\cf5 \strokec5  \cf14 \strokec14 0\cf5 \strokec5  \cf8 \strokec8 ?\cf5 \strokec5  \cf9 \strokec9 'text-green-600'\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'text-red-600'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  row \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9                     <tr id="trade-\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}\cf9 \strokec9 ">\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 \}\cf9 \strokec9 </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 instrument\cf8 \strokec8 \}\cf9 \strokec9 </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 platform \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 \}\cf9 \strokec9 </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 timeframe \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 \}\cf9 \strokec9 </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">\cf8 \strokec8 $\{\cf5 \strokec5 getStatusIcons\cf8 \strokec8 (\cf5 \strokec5 trade\cf8 \strokec8 )\}\cf9 \strokec9 </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm font-semibold \cf8 \strokec8 $\{\cf5 \strokec5 plClass\cf8 \strokec8 \}\cf9 \strokec9 ">\cf15 \strokec15 $\cf8 \strokec8 $\{\cf5 \strokec5 pl\cf8 \strokec8 .\cf5 \strokec5 toFixed\cf8 \strokec8 (\cf14 \strokec14 2\cf8 \strokec8 )\}\cf9 \strokec9 </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                             <button class="text-indigo-600 hover:text-indigo-900 mr-2 edit-trade-btn" data-id="\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}\cf9 \strokec9 ">Edit</button>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                             <button class="text-red-600 hover:text-red-900 delete-trade-btn" data-id="\cf8 \strokec8 $\{\cf5 \strokec5 trade\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}\cf9 \strokec9 ">Delete</button>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         </td>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     </tr>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                 `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3                 tradesTableBody\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 +=\cf5 \strokec5  row\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         addTradeBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             tradeModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'block'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-modal-title'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Add Trade'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             tradeForm\cf8 \strokec8 .\cf5 \strokec5 reset\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-id'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-date'\cf8 \strokec8 ).\cf5 \strokec5 valueAsDate \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         cancelTradeBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             tradeModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         tradeForm\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'submit'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             e\cf8 \strokec8 .\cf5 \strokec5 preventDefault\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  tradeId \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-id'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  tradeData \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 date\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-date'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 instrument\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-instrument'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 entry\cf8 \strokec8 :\cf5 \strokec5  parseFloat\cf8 \strokec8 (\cf5 \strokec5 document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-entry'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3                 exit\cf8 \strokec8 :\cf5 \strokec5  parseFloat\cf8 \strokec8 (\cf5 \strokec5 document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-exit'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ),\cf5 \cb1 \strokec5 \
+\cb3                 size\cf8 \strokec8 :\cf5 \strokec5  parseFloat\cf8 \strokec8 (\cf5 \strokec5 document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-size'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 ||\cf5 \strokec5  \cf12 \strokec12 null\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 marketCondition\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-market-condition'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 notes\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-notes'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 type\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-type'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 timeframe\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-timeframe'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 platform\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-platform'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 tradeId\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  tradeRef \cf8 \strokec8 =\cf5 \strokec5  doc\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /trades`\cf8 \strokec8 ,\cf5 \strokec5  tradeId\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  updateDoc\cf8 \strokec8 (\cf5 \strokec5 tradeRef\cf8 \strokec8 ,\cf5 \strokec5  tradeData\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  addDoc\cf8 \strokec8 (\cf5 \strokec5 collection\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /trades`\cf8 \strokec8 ),\cf5 \strokec5  tradeData\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 tradeModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "Error saving trade: "\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         tradesTableBody\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  target \cf8 \strokec8 =\cf5 \strokec5  e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 closest\cf8 \strokec8 (\cf9 \strokec9 'button'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 target\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  tradeId \cf8 \strokec8 =\cf5 \strokec5  target\cf8 \strokec8 .\cf5 \strokec5 dataset\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 contains\cf8 \strokec8 (\cf9 \strokec9 'delete-trade-btn'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  deleteDoc\cf8 \strokec8 (\cf5 \strokec5 doc\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /trades`\cf8 \strokec8 ,\cf5 \strokec5  tradeId\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "Error deleting trade: "\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 contains\cf8 \strokec8 (\cf9 \strokec9 'edit-trade-btn'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  tradeRef \cf8 \strokec8 =\cf5 \strokec5  doc\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /trades`\cf8 \strokec8 ,\cf5 \strokec5  tradeId\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  tradeSnap \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  getDoc\cf8 \strokec8 (\cf5 \strokec5 tradeRef\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 tradeSnap\cf8 \strokec8 .\cf5 \strokec5 exists\cf8 \strokec8 ())\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  tradeData \cf8 \strokec8 =\cf5 \strokec5  tradeSnap\cf8 \strokec8 .\cf5 \strokec5 data\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-id'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeId\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-date'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 date\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-instrument'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 instrument\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-entry'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 entry\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-exit'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 exit\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-size'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 size \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-market-condition'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 marketCondition \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-notes'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 notes \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-type'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 type \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 'Long'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-timeframe'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 timeframe \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 'Daytrade'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-platform'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  tradeData\cf8 \strokec8 .\cf5 \strokec5 platform \cf8 \strokec8 ||\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'trade-modal-title'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Edit Trade'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     tradeModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'block'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf10 \strokec10 // --- JOURNAL ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  journalModal \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-modal'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  addJournalEntryBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'add-journal-entry-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  cancelJournalBtn \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'cancel-journal-btn'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  journalForm \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-form'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  journalEntriesContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-entries'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  journalWarning \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-warning'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  checklistContainer \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-checklist'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  setupJournalListeners\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  journalCollection \cf8 \strokec8 =\cf5 \strokec5  collection\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /journal`\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             journalUnsubscribe \cf8 \strokec8 =\cf5 \strokec5  onSnapshot\cf8 \strokec8 (\cf5 \strokec5 journalCollection\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 snapshot\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  entries \cf8 \strokec8 =\cf5 \strokec5  snapshot\cf8 \strokec8 .\cf5 \strokec5 docs\cf8 \strokec8 .\cf5 \strokec5 map\cf8 \strokec8 (\cf5 \strokec5 doc \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 (\{...\cf5 \strokec5 doc\cf8 \strokec8 .\cf5 \strokec5 data\cf8 \strokec8 (),\cf5 \strokec5  id\cf8 \strokec8 :\cf5 \strokec5  doc\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}));\cf5 \cb1 \strokec5 \
+\cb3                 renderJournalEntries\cf8 \strokec8 (\cf5 \strokec5 entries\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  getChecklistDisplay\cf8 \strokec8 (\cf5 \strokec5 checklistData\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 checklistData\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  checkIcon \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" /></svg>`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  crossIcon \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `<svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-500" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" /></svg>`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 let\cf5 \strokec5  html \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 '<div class="mt-4 border-t pt-4"><h4 class="text-md font-medium text-gray-700 mb-2">Pre-Trade Checklist</h4><div class="space-y-1">'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  labels \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 macro\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "A. Analyze Macro Environment"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 oversized\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "B. Did not oversize my position"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 revenge\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "C. Not taking a revenge trade"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 analysis\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "D. I have done my analysis and Notes"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 risk\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "E. Proper Risk Management Strategy"\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 stoploss\cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 "F. Stop Loss in Place"\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 for\cf5 \strokec5  \cf8 \strokec8 (\cf12 \strokec12 const\cf5 \strokec5  key \cf12 \strokec12 in\cf5 \strokec5  labels\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  isChecked \cf8 \strokec8 =\cf5 \strokec5  checklistData\cf8 \strokec8 [\cf5 \strokec5 key\cf8 \strokec8 ];\cf5 \cb1 \strokec5 \
+\cb3                 html \cf8 \strokec8 +=\cf5 \strokec5  \cf9 \strokec9 `<div class="flex items-center text-sm \cf8 \strokec8 $\{\cf5 \strokec5 isChecked \cf8 \strokec8 ?\cf5 \strokec5  \cf9 \strokec9 'text-gray-800'\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf9 \strokec9 'text-gray-500'\cf8 \strokec8 \}\cf9 \strokec9 ">\cf8 \strokec8 $\{\cf5 \strokec5 isChecked \cf8 \strokec8 ?\cf5 \strokec5  checkIcon \cf8 \strokec8 :\cf5 \strokec5  crossIcon\cf8 \strokec8 \}\cf9 \strokec9 <span class="ml-2">\cf8 \strokec8 $\{\cf5 \strokec5 labels\cf8 \strokec8 [\cf5 \strokec5 key\cf8 \strokec8 ]\}\cf9 \strokec9 </span></div>`\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             html \cf8 \strokec8 +=\cf5 \strokec5  \cf9 \strokec9 '</div></div>'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 return\cf5 \strokec5  html\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  renderJournalEntries\cf8 \strokec8 (\cf5 \strokec5 entries\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             journalEntriesContainer\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             entries\cf8 \strokec8 .\cf5 \strokec5 sort\cf8 \strokec8 ((\cf5 \strokec5 a\cf8 \strokec8 ,\cf5 \strokec5 b\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  b\cf8 \strokec8 .\cf5 \strokec5 createdAt\cf8 \strokec8 .\cf5 \strokec5 toDate\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 -\cf5 \strokec5  a\cf8 \strokec8 .\cf5 \strokec5 createdAt\cf8 \strokec8 .\cf5 \strokec5 toDate\cf8 \strokec8 ()).\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 entry \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  entryElement \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf9 \cb3 \strokec9                     <div class="bg-white p-6 rounded-lg shadow-md" id="journal-\cf8 \strokec8 $\{\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}\cf9 \strokec9 ">\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <div class="flex justify-between items-start">\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                              <div>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                                 <h3 class="text-xl font-bold mb-2">\cf8 \strokec8 $\{\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 title\cf8 \strokec8 \}\cf9 \strokec9 </h3>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                                 <p class="text-xs text-gray-500 mb-2">\cf8 \strokec8 $\{\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 createdAt\cf8 \strokec8 .\cf5 \strokec5 toDate\cf8 \strokec8 ().\cf5 \strokec5 toLocaleString\cf8 \strokec8 ()\}\cf9 \strokec9 </p>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                              </div>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                              <div class="flex-shrink-0 ml-4">\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                                 <button class="text-indigo-600 hover:text-indigo-900 mr-2 edit-journal-btn" data-id="\cf8 \strokec8 $\{\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}\cf9 \strokec9 ">Edit</button>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                                 <button class="text-red-600 hover:text-red-900 delete-journal-btn" data-id="\cf8 \strokec8 $\{\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 \}\cf9 \strokec9 ">Delete</button>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                             </div>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         </div>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         <p class="text-gray-700 whitespace-pre-wrap mt-2">\cf8 \strokec8 $\{\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 content\cf8 \strokec8 \}\cf9 \strokec9 </p>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                         \cf8 \strokec8 $\{\cf5 \strokec5 getChecklistDisplay\cf8 \strokec8 (\cf5 \strokec5 entry\cf8 \strokec8 .\cf5 \strokec5 checklist\cf8 \strokec8 )\}\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                     </div>\cf5 \cb1 \strokec5 \
+\cf9 \cb3 \strokec9                 `\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3                 journalEntriesContainer\cf8 \strokec8 .\cf5 \strokec5 innerHTML \cf8 \strokec8 +=\cf5 \strokec5  entryElement\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         addJournalEntryBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             journalModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'block'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-modal-title'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'New Journal Entry'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             journalForm\cf8 \strokec8 .\cf5 \strokec5 reset\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             journalWarning\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-id'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 ''\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         cancelJournalBtn\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             journalModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         journalForm\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'submit'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             e\cf8 \strokec8 .\cf5 \strokec5 preventDefault\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  checkboxes \cf8 \strokec8 =\cf5 \strokec5  checklistContainer\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 'input[type="checkbox"]'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  allChecked \cf8 \strokec8 =\cf5 \strokec5  \cf13 \strokec13 Array\cf8 \strokec8 .\cf12 \strokec12 from\cf8 \strokec8 (\cf5 \strokec5 checkboxes\cf8 \strokec8 ).\cf5 \strokec5 every\cf8 \strokec8 (\cf5 \strokec5 cb \cf8 \strokec8 =>\cf5 \strokec5  cb\cf8 \strokec8 .\cf5 \strokec5 checked\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 allChecked\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 journalWarning\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 remove\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             journalWarning\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  checklistData \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\};\cf5 \cb1 \strokec5 \
+\cb3             checkboxes\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 cb \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 checklistData\cf8 \strokec8 [\cf5 \strokec5 cb\cf8 \strokec8 .\cf5 \strokec5 name\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 =\cf5 \strokec5  cb\cf8 \strokec8 .\cf5 \strokec5 checked\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  journalId \cf8 \strokec8 =\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-id'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  journalData \cf8 \strokec8 =\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-title'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 content\cf8 \strokec8 :\cf5 \strokec5  document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-content'\cf8 \strokec8 ).\cf5 \strokec5 value\cf8 \strokec8 ,\cf5 \cb1 \strokec5 \
+\cb3                 createdAt\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 (),\cf5 \cb1 \strokec5 \
+\cb3                 checklist\cf8 \strokec8 :\cf5 \strokec5  checklistData\cb1 \
+\cb3             \cf8 \strokec8 \};\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 journalId\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  journalRef \cf8 \strokec8 =\cf5 \strokec5  doc\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /journal`\cf8 \strokec8 ,\cf5 \strokec5  journalId\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  updateDoc\cf8 \strokec8 (\cf5 \strokec5 journalRef\cf8 \strokec8 ,\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \strokec5  \cf8 \strokec8 ...\cf5 \strokec5 journalData\cf8 \strokec8 ,\cf5 \strokec5  updatedAt\cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 new\cf5 \strokec5  \cf13 \strokec13 Date\cf8 \strokec8 ()\cf5 \strokec5  \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  addDoc\cf8 \strokec8 (\cf5 \strokec5 collection\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /journal`\cf8 \strokec8 ),\cf5 \strokec5  journalData\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3                 journalModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'none'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "Error saving journal entry: "\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3         journalEntriesContainer\cf8 \strokec8 .\cf5 \strokec5 addEventListener\cf8 \strokec8 (\cf9 \strokec9 'click'\cf8 \strokec8 ,\cf5 \strokec5  \cf12 \strokec12 async\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 e\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 userId\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  target \cf8 \strokec8 =\cf5 \strokec5  e\cf8 \strokec8 .\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 closest\cf8 \strokec8 (\cf9 \strokec9 'button'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (!\cf5 \strokec5 target\cf8 \strokec8 )\cf5 \strokec5  \cf12 \strokec12 return\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  journalId \cf8 \strokec8 =\cf5 \strokec5  target\cf8 \strokec8 .\cf5 \strokec5 dataset\cf8 \strokec8 .\cf5 \strokec5 id\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 contains\cf8 \strokec8 (\cf9 \strokec9 'delete-journal-btn'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 try\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 await\cf5 \strokec5  deleteDoc\cf8 \strokec8 (\cf5 \strokec5 doc\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /journal`\cf8 \strokec8 ,\cf5 \strokec5  journalId\cf8 \strokec8 ));\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \strokec5  \cf12 \strokec12 catch\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 error\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     console\cf8 \strokec8 .\cf5 \strokec5 error\cf8 \strokec8 (\cf9 \strokec9 "Error deleting journal entry: "\cf8 \strokec8 ,\cf5 \strokec5  error\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 target\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 contains\cf8 \strokec8 (\cf9 \strokec9 'edit-journal-btn'\cf8 \strokec8 ))\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  journalRef \cf8 \strokec8 =\cf5 \strokec5  doc\cf8 \strokec8 (\cf5 \strokec5 db\cf8 \strokec8 ,\cf5 \strokec5  \cf9 \strokec9 `artifacts/\cf8 \strokec8 $\{\cf5 \strokec5 appId\cf8 \strokec8 \}\cf9 \strokec9 /users/\cf8 \strokec8 $\{\cf5 \strokec5 userId\cf8 \strokec8 \}\cf9 \strokec9 /journal`\cf8 \strokec8 ,\cf5 \strokec5  journalId\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  journalSnap \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 await\cf5 \strokec5  getDoc\cf8 \strokec8 (\cf5 \strokec5 journalRef\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 journalSnap\cf8 \strokec8 .\cf5 \strokec5 exists\cf8 \strokec8 ())\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  journalData \cf8 \strokec8 =\cf5 \strokec5  journalSnap\cf8 \strokec8 .\cf5 \strokec5 data\cf8 \strokec8 ();\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-id'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  journalId\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-title'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  journalData\cf8 \strokec8 .\cf5 \strokec5 title\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-content'\cf8 \strokec8 ).\cf5 \strokec5 value \cf8 \strokec8 =\cf5 \strokec5  journalData\cf8 \strokec8 .\cf5 \strokec5 content\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cb1 \
+\cb3                     \cf10 \strokec10 // Populate checklist\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  checkboxes \cf8 \strokec8 =\cf5 \strokec5  checklistContainer\cf8 \strokec8 .\cf5 \strokec5 querySelectorAll\cf8 \strokec8 (\cf9 \strokec9 'input[type="checkbox"]'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     checkboxes\cf8 \strokec8 .\cf5 \strokec5 forEach\cf8 \strokec8 (\cf5 \strokec5 cb \cf8 \strokec8 =>\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3                         cb\cf8 \strokec8 .\cf5 \strokec5 checked \cf8 \strokec8 =\cf5 \strokec5  journalData\cf8 \strokec8 .\cf5 \strokec5 checklist \cf8 \strokec8 ?\cf5 \strokec5  journalData\cf8 \strokec8 .\cf5 \strokec5 checklist\cf8 \strokec8 [\cf5 \strokec5 cb\cf8 \strokec8 .\cf5 \strokec5 name\cf8 \strokec8 ]\cf5 \strokec5  \cf8 \strokec8 :\cf5 \strokec5  \cf12 \strokec12 false\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\
+\cb3                     journalWarning\cf8 \strokec8 .\cf5 \strokec5 classList\cf8 \strokec8 .\cf5 \strokec5 add\cf8 \strokec8 (\cf9 \strokec9 'hidden'\cf8 \strokec8 );\cf5 \cb1 \strokec5 \
+\cb3                     document\cf8 \strokec8 .\cf5 \strokec5 getElementById\cf8 \strokec8 (\cf9 \strokec9 'journal-modal-title'\cf8 \strokec8 ).\cf5 \strokec5 textContent \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'Edit Journal Entry'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                     journalModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 'block'\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \});\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         window\cf8 \strokec8 .\cf5 \strokec5 onclick \cf8 \strokec8 =\cf5 \strokec5  \cf12 \strokec12 function\cf8 \strokec8 (\cf5 \strokec5 event\cf8 \strokec8 )\cf5 \strokec5  \cf8 \strokec8 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 event\cf8 \strokec8 .\cf5 \strokec5 target \cf8 \strokec8 ==\cf5 \strokec5  tradeModal\cf8 \strokec8 )\cf5 \strokec5  tradeModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "none"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf8 \strokec8 (\cf5 \strokec5 event\cf8 \strokec8 .\cf5 \strokec5 target \cf8 \strokec8 ==\cf5 \strokec5  journalModal\cf8 \strokec8 )\cf5 \strokec5  journalModal\cf8 \strokec8 .\cf5 \strokec5 style\cf8 \strokec8 .\cf5 \strokec5 display \cf8 \strokec8 =\cf5 \strokec5  \cf9 \strokec9 "none"\cf8 \strokec8 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 \}\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 body\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 html\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+}
